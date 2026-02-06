@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: auto border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f8b6d2, #b6d8ff);
+    color: #333;
+}
+
+
+p {
+    margin-bottom: 20px;
+    word-spacing: 4px;
+}
+th {
+    background-color: #4a90e2;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(255,255,255,0.85);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #ff5fa2;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+}
+
+nav ul li a:hover {
+    color: #4a90e2;
+}
+
+/* SECTION */
+section {
+    padding: 80px 15%;
+    min-height: 80vh;
+    color: #333;
+}
+
+h2 {
+    color: #ff5fa2;
+    margin-bottom: 5px;
+}
+
+/* HOME */
+.home {
+    display: box;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-text h1 {
+    font-size: 40x;
+}
+
+.home-text h2 {
+    font-size: 50px;
+}
+
+
+.home-text span {
+    color: #4a90e2;
+}
+
+table {
+    margin-top: -20px;
+}
+
+/* ABOUT */
+.about p {
+    color: #333;
+}
+.bio {
+    margin-top: -10px;
+    background-color: azure;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.6);
+}
+h3 {
+    font-size: 25px;
+    padding-bottom: 15px;
+    padding-top: -20px;
+    color: #4a90e2;
+}
+/* CONTACT */
+.contact form {
+    max-width: 500px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+}
+
+.contact button {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+
+.contact button:hover {
+    background: #ff5fa2;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.7);
+}
